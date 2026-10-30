@@ -54,4 +54,4 @@ The project was part of the selection process that led to my acceptance into the
 
 I'm interested in junior opportunities in **Frontend Development, Web Development, and Full-Stack Engineering**.
 
-[GitHub](https://github.com/LolloIsOnFire) · [LinkedIn](https://www.linkedin.com/)
+[GitHub](https://github.com/LolloIsOnFire)
