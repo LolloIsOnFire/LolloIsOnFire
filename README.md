@@ -37,6 +37,8 @@ The project includes real service integrations and controlled acceptance tests. 
 
 **Status:** In active development · **Source code:** Private
 
+[View engineering case study](https://github.com/LolloIsOnFire/personal-ai-ecosystem-showcase)
+
 ### 📍 SpotIt — Location-based social discovery app
 **React Native · Expo · Expo Router · Supabase · Zustand**
 
@@ -45,6 +47,8 @@ A mobile application for discovering nearby activities, creating time-limited me
 ![In development](https://img.shields.io/badge/In_active_development-065F46?style=for-the-badge&logo=git&logoColor=white) ![Private source](https://img.shields.io/badge/Private_source-334155?style=for-the-badge&logo=github&logoColor=white)
 
 **Status:** In active development · **Source code:** Private
+
+[View engineering case study](https://github.com/LolloIsOnFire/spotit-showcase)
 
 ### 🌐 JEE Website — IT recruitment assessment
 **Next.js · TypeScript · Tailwind CSS · Strapi · REST API**
