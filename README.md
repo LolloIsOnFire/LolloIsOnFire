@@ -6,9 +6,9 @@
 
 **Computer Engineering student at Politecnico di Torino**
 
-![AI & Automation](https://img.shields.io/badge/AI_%26_Automation-243B53?style=flat-square)
-![Full Stack](https://img.shields.io/badge/Full--Stack-2563EB?style=flat-square)
-![Turin, Italy](https://img.shields.io/badge/Turin%2C_Italy-475569?style=flat-square)
+![AI & Automation](https://img.shields.io/badge/AI_%26_Automation-312E81?style=for-the-badge&logo=openai&logoColor=white)
+![Full Stack](https://img.shields.io/badge/Full--Stack-1D4ED8?style=for-the-badge&logo=typescript&logoColor=white)
+![Turin, Italy](https://img.shields.io/badge/Turin%2C_Italy-334155?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
@@ -33,7 +33,7 @@ An experimental personal assistant that connects structured memory, email, calen
 
 The project includes real service integrations and controlled acceptance tests. Model quality, background performance and broader usability remain active research and development areas.
 
-![In development](https://img.shields.io/badge/Status-In_development-2563EB?style=flat-square) ![Private source](https://img.shields.io/badge/Source-Private-475569?style=flat-square)
+![In development](https://img.shields.io/badge/In_active_development-065F46?style=for-the-badge&logo=git&logoColor=white) ![Private source](https://img.shields.io/badge/Private_source-334155?style=for-the-badge&logo=github&logoColor=white)
 
 **Status:** In active development · **Source code:** Private
 
@@ -42,7 +42,7 @@ The project includes real service integrations and controlled acceptance tests. 
 
 A mobile application for discovering nearby activities, creating time-limited meetups and connecting through event-based chats. The project explores location permissions, authentication, maps and application state management.
 
-![In development](https://img.shields.io/badge/Status-In_development-2563EB?style=flat-square) ![Private source](https://img.shields.io/badge/Source-Private-475569?style=flat-square)
+![In development](https://img.shields.io/badge/In_active_development-065F46?style=for-the-badge&logo=git&logoColor=white) ![Private source](https://img.shields.io/badge/Private_source-334155?style=for-the-badge&logo=github&logoColor=white)
 
 **Status:** In active development · **Source code:** Private
 
