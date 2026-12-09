@@ -14,6 +14,20 @@
 
 ---
 
+## Featured project: SEGNALE
+
+<a href="https://lorenzopelagalli.vercel.app">
+  <img src="https://raw.githubusercontent.com/LolloIsOnFire/segnale-showcase/main/assets/cover.jpg" alt="SEGNALE, an audiovisual portfolio by Lorenzo Pelagalli" width="100%">
+</a>
+
+SEGNALE is my personal portfolio, built as one continuous audiovisual scene. A shared Three.js world moves through seven chapters covering my background, PAIE, SpotIt, selected work, student organisations, personal interests, and contact.
+
+The release uses React 19, TypeScript, Three.js, Vite, Web Audio, and Playwright. It includes pointer and touch interactions, a draggable Junior Enterprises globe, a BEST member-city atlas, five Off Script installations, adaptive pixel density, reduced-motion support, and a usable fallback when WebGL is unavailable.
+
+**[Enter the live portfolio](https://lorenzopelagalli.vercel.app)** · **[Read the public case study](https://github.com/LolloIsOnFire/segnale-showcase)**
+
+---
+
 ## 👨‍💻 About me
 
 I build web and mobile applications and explore reliable AI-powered systems. My interests span agentic workflows, backend integrations, human-in-the-loop execution and product development.
